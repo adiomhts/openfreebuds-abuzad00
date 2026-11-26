@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.openfreebuds" path="/org/gnome/shell/extensions/openfreebuds/">
+    <key name="show-battery" type="b">
+      <default>true</default>
+      <summary>Show Battery Section</summary>
+      <description>Display battery indicators for earbuds and charging case.</description>
+    </key>
+    <key name="show-anc-modes" type="b">
+      <default>true</default>
+      <summary>Show Noise Control Modes</summary>
+      <description>Display buttons for Noise Cancelling, Off, and Awareness modes.</description>
+    </key>
+    <key name="show-anc-levels" type="b">
+      <default>true</default>
+      <summary>Show ANC Intensity Levels</summary>
+      <description>Display level selectors when noise cancelling is active.</description>
+    </key>
+    <key name="show-low-latency" type="b">
+      <default>true</default>
+      <summary>Show Low-Latency Switch</summary>
+      <description>Display the toggle for low-latency audio mode.</description>
+    </key>
+    <key name="show-sound-quality" type="b">
+      <default>true</default>
+      <summary>Show Sound Quality Preference</summary>
+      <description>Display options to prioritize sound quality or connection quality.</description>
+    </key>
+    <key name="show-equalizer" type="b">
+      <default>true</default>
+      <summary>Show Equalizer Presets</summary>
+      <description>Display equalizer presets submenu.</description>
+    </key>
+    <key name="show-settings-button" type="b">
+      <default>true</default>
+      <summary>Show Header Settings Icon</summary>
+      <description>Show settings icon in the submenu header.</description>
+    </key>
+    <key name="show-open-app" type="b">
+      <default>true</default>
+      <summary>Show Open App Button</summary>
+      <description>Display the item to open full OpenFreebuds application.</description>
+    </key>
+    <key name="show-anc-labels" type="b">
+      <default>true</default>
+      <summary>Show ANC Labels</summary>
+      <description>Show text labels below the ANC mode buttons.</description>
+    </key>
+    <key name="button-subtitle" type="s">
+      <default>'anc-mode'</default>
+      <summary>Toggle Button Subtitle</summary>
+      <description>What to show in the toggle subtitle: 'anc-mode', 'battery', or 'both'.</description>
+    </key>
+    <key name="anc-button-size" type="i">
+      <default>56</default>
+      <summary>ANC Button Size</summary>
+      <description>Diameter in pixels of the noise control circular buttons.</description>
+    </key>
+    <key name="anc-icon-size" type="i">
+      <default>30</default>
+      <summary>ANC Icon Size</summary>
+      <description>Size in pixels of the icons inside noise control buttons.</description>
+    </key>
+    <key name="battery-icon-size" type="i">
+      <default>20</default>
+      <summary>Battery Icon Size</summary>
+      <description>Size in pixels of the battery icons.</description>
+    </key>
+    <key name="poll-interval" type="i">
+      <default>3</default>
+      <summary>Polling Interval</summary>
+      <description>Interval in seconds between device status updates.</description>
+    </key>
+    <key name="quick-toggle-action" type="s">
+      <default>'cycle-anc'</default>
+      <summary>Quick Toggle Click Action</summary>
+      <description>Action when clicking the main toggle button ('cycle-anc' or 'open-menu').</description>
+    </key>
+  </schema>
+</schemalist>

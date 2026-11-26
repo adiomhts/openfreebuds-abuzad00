@@ -1,0 +1,15 @@
+{
+  "name": "OpenFreebuds",
+  "description": "Huawei FreeBuds controls, battery info, and ANC settings in Quick Settings via OpenFreebuds",
+  "uuid": "openfreebuds@abuzad00",
+  "settings-schema": "org.gnome.shell.extensions.openfreebuds",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "url": "https://mmk.pw/en/openfreebuds/",
+  "version": 3
+}

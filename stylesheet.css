@@ -1,0 +1,133 @@
+/* OpenFreebuds Quick Settings Extension Styles */
+
+.ofb-battery-item {
+    padding: 0 !important;
+    margin: 6px 10px !important;
+}
+
+.ofb-battery-container {
+    padding: 12px 14px;
+    margin: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    spacing: 12px;
+}
+
+.ofb-battery-col {
+    spacing: 4px;
+}
+
+.ofb-battery-icon {
+    icon-size: 20px;
+}
+
+.ofb-battery-val {
+    font-size: 14px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.ofb-battery-name {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.ofb-anc-item {
+    padding: 0 !important;
+    margin: 8px 10px 12px 10px !important;
+}
+
+.ofb-anc-container {
+    width: 100%;
+    margin: 0;
+    spacing: 14px;
+}
+
+.ofb-anc-col {
+    spacing: 4px;
+}
+
+.ofb-anc-button {
+    width: 56px;
+    height: 56px;
+    border-radius: 28px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 2px solid transparent;
+    transition-duration: 150ms;
+}
+
+.ofb-anc-button:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.ofb-anc-button:active,
+.ofb-anc-button.active {
+    background-color: rgba(53, 132, 228, 0.25);
+    border-color: #3584e4;
+}
+
+.ofb-anc-icon {
+    icon-size: 30px;
+}
+
+.ofb-anc-label {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.65);
+    text-align: center;
+}
+
+.ofb-anc-label.active {
+    color: #78aeed;
+    font-weight: bold;
+}
+
+.ofb-anc-levels-item {
+    padding: 0 !important;
+    margin: 4px 10px 8px 10px !important;
+}
+
+.ofb-anc-levels-row {
+    margin: 0;
+    spacing: 6px;
+}
+
+.ofb-level-btn {
+    border-radius: 8px;
+    padding: 4px 10px;
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid transparent;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.ofb-level-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.ofb-level-btn.active {
+    background-color: rgba(53, 132, 228, 0.35);
+    border-color: #3584e4;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.ofb-section-header {
+    font-size: 11px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.45);
+    padding: 6px 12px 2px 12px;
+}
+
+.ofb-settings-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 16px;
+    padding: 6px;
+    background-color: transparent;
+}
+
+.ofb-settings-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
